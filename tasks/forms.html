@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TSRTC General Bus Pass Application</title>
+</head>
+<body>
+
+    <table align="center" border="0" width="200" >
+        <tr>
+            <td colspan="2" align="center" bgcolor="#d0e4ff">
+                <img src="./bus.jpg" height="110" width="850px" >
+            </td>
+        </tr>
+    </table>
+
+    <form>
+        <fieldset style="width:800px; margin:auto;">
+            <legend><b>APPLICATION DETAILS</b></legend>
+            <table width="100%">
+                <tr>
+                    <td>Name *</td>
+                    <td><input type="text"></td>
+                    <td>Father's/Guardian’s Name *</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Date of birth *</td>
+                    <td><input type="date"></td>
+                    <td>Gender *</td>
+                    <td>
+                        <input type="radio" name="gender"> Female
+                        <input type="radio" name="gender"> Male
+                    </td>
+                </tr>
+                <tr>
+                    <td>Age As No :</td>
+                    <td><input type="text"></td>
+                    <td>Aadhaar No :</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>WhatsApp No</td>
+                    <td><input type="text"></td>
+                    <td>E-mail Id *</td>
+                    <td><input type="email"></td>
+                </tr>
+                <tr>
+                    <td>Photo *</td>
+                    <td colspan="3"><input type="file"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="width:800px; margin:auto;">
+            <legend><b>RESIDENTIAL ADDRESS DETAILS</b></legend>
+            <table width="100%">
+                <tr>
+                    <td>Applicant’s Address *</td>
+                    <td><textarea rows="3" cols="30"></textarea></td>
+                    <td>District *</td>
+                    <td>
+                        <select>
+                            <option>Prakasam</option>
+                            <option >Guntur</option>
+                            <option>Krishna</option>
+                            <option>Palnadu</option>
+                            <option>NTR District</option>
+
+                    </select></td>
+                </tr>
+                <tr>
+                    <td>Mandal *</td>
+                    <td>
+                        <select>
+                            <option>Ongole</option>
+                            <option>Markapuram</option>
+                            <option>Bapatla</option>
+                            <OPTION>Dachepalle</OPTION>
+                            <option>Chirala</option>
+                        </select>
+                    </td>
+                    <td>Village *</td>
+                    <td>
+                        <select>
+                            <option>Giddalur</option>
+                            <option>Banglore</option>
+                            <option>HYDERABAD</option>
+                            <option>Vijayawada</option>
+                            <option>Vizag</option>
+                            <option>Chennai</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Pincode *</td>
+                    <td><input type="text"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="width:800px; margin:auto;">
+            <legend><b>PASS TYPE DETAILS</b></legend>
+            <table width="100%">
+                <tr>
+                    <td>City *</td>
+                    <td>
+                        <select>
+                            <option>HYDERABAD</option>
+                            <option>WARANGAL</option>
+                        </select>
+                    </td>
+                    <td>Pass Type *</td>
+                    <td>
+                        <select>
+                            <option>--Select--</option>
+                            <option>General</option>
+                            <option>Student</option>
+                            <option>Employee</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br><br>
+
+        <table align="center">
+            <tr>
+                <td colspan="2" align="center">
+                    <img src="https://dummyimage.com/150x50/ffffff/000000&text=W6+8HP+C" alt="captcha">
+                    <br><br>
+                    <input type="text" placeholder="Enter Captcha Code">
+                    <br><br>
+                    <input type="submit" value="submit">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
